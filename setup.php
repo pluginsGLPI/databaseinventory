@@ -32,7 +32,7 @@ use Glpi\Plugin\Hooks;
 
 use function Safe\define;
 
-define('PLUGIN_DATABASEINVENTORY_VERSION', '1.2.0');
+define('PLUGIN_DATABASEINVENTORY_VERSION', '1.2.1');
 
 // Minimal GLPI version, inclusive
 define('PLUGIN_DATABASEINVENTORY_MIN_GLPI', '12.0.0');

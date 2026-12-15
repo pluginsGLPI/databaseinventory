@@ -138,12 +138,8 @@ class PluginDatabaseinventoryContactLog extends CommonDBTM
         TemplateRenderer::getInstance()->display(
             '@databaseinventory/contactlog.html.twig',
             [
-<<<<<<< HEAD
                 'itemtype'    => PluginDatabaseinventoryDatabaseParam::class,
-=======
-                'itemtype'    => PluginDatabaseinventoryDatabaseParam::getType(),
                 'pager'       => $pager,
->>>>>>> a3840b0 (Perf: paginate tabs, batch queries, evaluate dynamic groups once (#138))
                 'contactlogs' => $listofctlog,
                 'canread'     => $databaseparams->can($ID, READ),
             ],
@@ -262,12 +258,8 @@ class PluginDatabaseinventoryContactLog extends CommonDBTM
         TemplateRenderer::getInstance()->display(
             '@databaseinventory/contactlog.html.twig',
             [
-<<<<<<< HEAD
                 'itemtype'    => Agent::class,
-=======
-                'itemtype'    => Agent::getType(),
                 'pager'       => $pager,
->>>>>>> a3840b0 (Perf: paginate tabs, batch queries, evaluate dynamic groups once (#138))
                 'contactlogs' => $listofctlog,
                 'canread'     => $agent->can($ID, READ),
             ],

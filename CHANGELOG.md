@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- Improve performance of the Static groups, Contact logs and Computer groups tabs (paginated, loaded in a few queries)
+- Evaluate each dynamic group only once when an agent requests its database inventory parameters
+- Show an error when a database inventory request fails, and send each credential type only once
+- Do not lock the user session while waiting for the agent answer
+
 ## [1.2.1] - 2026-12-04
 
 ### Added

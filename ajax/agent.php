@@ -48,6 +48,9 @@ if (isset($_POST['action']) && isset($_POST['id'])) {
         throw new NotFoundHttpException();
     }
 
+    // The agent call can take seconds: release the session lock, the code below only reads the session
+    Session::writeClose();
+
     $answer = [];
 
     if ($_POST['action'] === PluginDatabaseinventoryInventoryAction::MA_PARTIAL) {

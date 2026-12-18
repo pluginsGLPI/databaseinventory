@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-08 05:15+0000\n"
+"POT-Creation-Date: 2026-12-18 04:37+0000\n"
 "PO-Revision-Date: 2023-09-22 13:12+0000\n"
 "Last-Translator: feonsu <feonsu@gmail.com>, 2025\n"
 "Language-Team: Slovak (Slovakia) (https://app.transifex.com/teclib/teams/28042/sk_SK/)\n"
@@ -20,14 +20,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: sk_SK\n"
 "Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 && n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
-
-#: templates/databaseparam.html.twig inc/databaseparam.class.php:115
-msgid "Execution frequency for partial inventory"
-msgstr "Frekvencia spúšťania pre čiastočný inventár"
-
-#: templates/databaseparam.html.twig
-msgid "Execution delay"
-msgstr "Oneskorenie spúšťania"
 
 #: templates/credential.html.twig
 msgid "Port"
@@ -45,38 +37,42 @@ msgstr "Heslo"
 msgid "Socket"
 msgstr "Soket"
 
-#: front/computergroup.form.php:62 front/computergroup.form.php:71
-msgid "Please select a computer"
-msgstr "Vyberte počítač"
+#: templates/databaseparam.html.twig inc/databaseparam.class.php:115
+msgid "Execution frequency for partial inventory"
+msgstr "Frekvencia spúšťania pre čiastočný inventár"
+
+#: templates/databaseparam.html.twig
+msgid "Execution delay"
+msgstr "Oneskorenie spúšťania"
 
 #: front/menu.php:37 front/menu.php:46 inc/profile.class.php:39
 #: inc/menu.class.php:35
 msgid "Database Inventory"
 msgstr "Inventár databáz"
 
-#: inc/computergroup.class.php:69 inc/databaseparam_computergroup.class.php:97
-msgid "Computer Group"
-msgid_plural "Computers Group"
-msgstr[0] "Počítačová skupina"
-msgstr[1] "Počítačové skupiny"
-msgstr[2] "Počítačové skupiny"
-msgstr[3] "Počítačové skupiny"
+#: front/computergroup.form.php:62 front/computergroup.form.php:71
+msgid "Please select a computer"
+msgstr "Vyberte počítač"
 
-#: inc/computergroup.class.php:118
-msgid "Number of dynamic items"
-msgstr "Počet dynamických položiek"
+#: inc/contactlog.class.php:84
+msgid "Contact log"
+msgid_plural "Contact logs"
+msgstr[0] "Kontaktný záznam"
+msgstr[1] "Kontaktné záznamy"
+msgstr[2] "Kontaktné záznamy"
+msgstr[3] "Kontaktné záznamy"
 
-#: inc/computergroup.class.php:131
-msgid "Number of static items"
-msgstr "Počet statických položiek"
+#: inc/databaseparam_credential.class.php:97 inc/credential.class.php:84
+msgid "Credential"
+msgid_plural "Credentials"
+msgstr[0] "Prihlasovací údaj"
+msgstr[1] "Prihlasovacie údaje"
+msgstr[2] "Prihlasovacie údaje"
+msgstr[3] "Prihlasovacie údaje"
 
-#: inc/computergroup.class.php:144
-msgid "List of dynamic items"
-msgstr "Zoznam dynamických položiek"
-
-#: inc/computergroup.class.php:159
-msgid "List of static items"
-msgstr "Zoznam statických položiek"
+#: inc/profile.class.php:56 inc/profile.class.php:65
+msgid "Run database inventory"
+msgstr "Spustiť inventár databáz"
 
 #: inc/computergroupstatic.class.php:82
 msgid "Static group"
@@ -86,17 +82,34 @@ msgstr[1] "Statické skupiny"
 msgstr[2] "Statické skupiny"
 msgstr[3] "Statické skupiny"
 
-#: inc/databaseparam.class.php:69
-msgid "Database params"
-msgid_plural "Databases params"
-msgstr[0] "Parameter databázy"
-msgstr[1] "Parametre databáz"
-msgstr[2] "Parametre databáz"
-msgstr[3] "Parametre databáz"
+#: inc/inventoryaction.class.php:49
+msgid "Run"
+msgstr "Spustiť"
 
-#: inc/databaseparam.class.php:107
-msgid "Partial inventory"
-msgstr "Čiastočný inventár"
+#: inc/inventoryaction.class.php:88
+msgid "Agent not found for computer"
+msgstr "Agent pre počítač nebol nájdený"
+
+#: inc/inventoryaction.class.php:147
+#, php-format
+msgid "Requested at %s"
+msgstr "Požiadané %s"
+
+#: inc/inventoryaction.class.php:197
+msgid "Request database inventory"
+msgstr "Požiadať o inventár databáz"
+
+#: inc/inventoryaction.class.php:198
+msgid "Ask agent to proceed a database inventory"
+msgstr "Požiadať agenta o vykonanie inventára databáz"
+
+#: inc/inventoryaction.class.php:205
+msgid "The agent did not answer in time"
+msgstr ""
+
+#: inc/inventoryaction.class.php:206
+msgid "The database inventory request failed"
+msgstr ""
 
 #: inc/credentialtype.class.php:81
 msgid "Credential type"
@@ -134,13 +147,41 @@ msgstr "PostgreSQL"
 msgid "MongoDB"
 msgstr "MongoDB"
 
-#: inc/credential.class.php:84 inc/databaseparam_credential.class.php:97
-msgid "Credential"
-msgid_plural "Credentials"
-msgstr[0] "Prihlasovací údaj"
-msgstr[1] "Prihlasovacie údaje"
-msgstr[2] "Prihlasovacie údaje"
-msgstr[3] "Prihlasovacie údaje"
+#: inc/databaseparam_computergroup.class.php:97 inc/computergroup.class.php:69
+msgid "Computer Group"
+msgid_plural "Computers Group"
+msgstr[0] "Počítačová skupina"
+msgstr[1] "Počítačové skupiny"
+msgstr[2] "Počítačové skupiny"
+msgstr[3] "Počítačové skupiny"
+
+#: inc/computergroup.class.php:118
+msgid "Number of dynamic items"
+msgstr "Počet dynamických položiek"
+
+#: inc/computergroup.class.php:131
+msgid "Number of static items"
+msgstr "Počet statických položiek"
+
+#: inc/computergroup.class.php:144
+msgid "List of dynamic items"
+msgstr "Zoznam dynamických položiek"
+
+#: inc/computergroup.class.php:159
+msgid "List of static items"
+msgstr "Zoznam statických položiek"
+
+#: inc/databaseparam.class.php:69
+msgid "Database params"
+msgid_plural "Databases params"
+msgstr[0] "Parameter databázy"
+msgstr[1] "Parametre databáz"
+msgstr[2] "Parametre databáz"
+msgstr[3] "Parametre databáz"
+
+#: inc/databaseparam.class.php:107
+msgid "Partial inventory"
+msgstr "Čiastočný inventár"
 
 #: inc/computergroupdynamic.class.php:46
 msgid "Dynamic group"
@@ -149,39 +190,6 @@ msgstr[0] "Dynamická skupina"
 msgstr[1] "Dynamické skupiny"
 msgstr[2] "Dynamické skupiny"
 msgstr[3] "Dynamické skupiny"
-
-#: inc/inventoryaction.class.php:47
-msgid "Run"
-msgstr "Spustiť"
-
-#: inc/inventoryaction.class.php:86
-msgid "Agent not found for computer"
-msgstr "Agent pre počítač nebol nájdený"
-
-#: inc/inventoryaction.class.php:145
-#, php-format
-msgid "Requested at %s"
-msgstr "Požiadané %s"
-
-#: inc/inventoryaction.class.php:195
-msgid "Request database inventory"
-msgstr "Požiadať o inventár databáz"
-
-#: inc/inventoryaction.class.php:196
-msgid "Ask agent to proceed a database inventory"
-msgstr "Požiadať agenta o vykonanie inventára databáz"
-
-#: inc/contactlog.class.php:84
-msgid "Contact log"
-msgid_plural "Contact logs"
-msgstr[0] "Kontaktný záznam"
-msgstr[1] "Kontaktné záznamy"
-msgstr[2] "Kontaktné záznamy"
-msgstr[3] "Kontaktné záznamy"
-
-#: inc/profile.class.php:56 inc/profile.class.php:65
-msgid "Run database inventory"
-msgstr "Spustiť inventár databáz"
 
 #: hook.php:101
 msgid "Run partial databases inventory"

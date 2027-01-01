@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 04:37+0000\n"
+"POT-Creation-Date: 2027-01-01 05:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -42,65 +42,11 @@ msgstr ""
 msgid "Execution delay"
 msgstr ""
 
-#: front/menu.php:37 front/menu.php:46 inc/profile.class.php:39
-#: inc/menu.class.php:35
-msgid "Database Inventory"
-msgstr ""
-
-#: front/computergroup.form.php:62 front/computergroup.form.php:71
-msgid "Please select a computer"
-msgstr ""
-
-#: inc/contactlog.class.php:84
-msgid "Contact log"
-msgid_plural "Contact logs"
-msgstr[0] ""
-msgstr[1] ""
-
-#: inc/databaseparam_credential.class.php:97 inc/credential.class.php:84
-msgid "Credential"
-msgid_plural "Credentials"
-msgstr[0] ""
-msgstr[1] ""
-
-#: inc/profile.class.php:56 inc/profile.class.php:65
-msgid "Run database inventory"
-msgstr ""
-
 #: inc/computergroupstatic.class.php:82
 msgid "Static group"
 msgid_plural "Static groups"
 msgstr[0] ""
 msgstr[1] ""
-
-#: inc/inventoryaction.class.php:49
-msgid "Run"
-msgstr ""
-
-#: inc/inventoryaction.class.php:88
-msgid "Agent not found for computer"
-msgstr ""
-
-#: inc/inventoryaction.class.php:147
-#, php-format
-msgid "Requested at %s"
-msgstr ""
-
-#: inc/inventoryaction.class.php:197
-msgid "Request database inventory"
-msgstr ""
-
-#: inc/inventoryaction.class.php:198
-msgid "Ask agent to proceed a database inventory"
-msgstr ""
-
-#: inc/inventoryaction.class.php:205
-msgid "The agent did not answer in time"
-msgstr ""
-
-#: inc/inventoryaction.class.php:206
-msgid "The database inventory request failed"
-msgstr ""
 
 #: inc/credentialtype.class.php:81
 msgid "Credential type"
@@ -136,9 +82,75 @@ msgstr ""
 msgid "MongoDB"
 msgstr ""
 
+#: inc/contactlog.class.php:84
+msgid "Contact log"
+msgid_plural "Contact logs"
+msgstr[0] ""
+msgstr[1] ""
+
 #: inc/databaseparam_computergroup.class.php:97 inc/computergroup.class.php:69
 msgid "Computer Group"
 msgid_plural "Computers Group"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/inventoryaction.class.php:49
+msgid "Run"
+msgstr ""
+
+#: inc/inventoryaction.class.php:88
+msgid "Agent not found for computer"
+msgstr ""
+
+#: inc/inventoryaction.class.php:147
+#, php-format
+msgid "Requested at %s"
+msgstr ""
+
+#: inc/inventoryaction.class.php:197
+msgid "Request database inventory"
+msgstr ""
+
+#: inc/inventoryaction.class.php:198
+msgid "Ask agent to proceed a database inventory"
+msgstr ""
+
+#: inc/inventoryaction.class.php:205
+msgid "The agent did not answer in time"
+msgstr ""
+
+#: inc/inventoryaction.class.php:206
+msgid "The database inventory request failed"
+msgstr ""
+
+#: inc/computergroupdynamic.class.php:46
+msgid "Dynamic group"
+msgid_plural "Dynamic groups"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/profile.class.php:39 inc/menu.class.php:35 front/menu.php:37
+#: front/menu.php:46
+msgid "Database Inventory"
+msgstr ""
+
+#: inc/profile.class.php:56 inc/profile.class.php:65
+msgid "Run database inventory"
+msgstr ""
+
+#: inc/databaseparam.class.php:69
+msgid "Database params"
+msgid_plural "Databases params"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/databaseparam.class.php:107
+msgid "Partial inventory"
+msgstr ""
+
+#: inc/databaseparam_credential.class.php:97 inc/credential.class.php:84
+msgid "Credential"
+msgid_plural "Credentials"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -158,21 +170,9 @@ msgstr ""
 msgid "List of static items"
 msgstr ""
 
-#: inc/databaseparam.class.php:69
-msgid "Database params"
-msgid_plural "Databases params"
-msgstr[0] ""
-msgstr[1] ""
-
-#: inc/databaseparam.class.php:107
-msgid "Partial inventory"
+#: front/computergroup.form.php:62 front/computergroup.form.php:71
+msgid "Please select a computer"
 msgstr ""
-
-#: inc/computergroupdynamic.class.php:46
-msgid "Dynamic group"
-msgid_plural "Dynamic groups"
-msgstr[0] ""
-msgstr[1] ""
 
 #: hook.php:101
 msgid "Run partial databases inventory"
